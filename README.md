@@ -24,7 +24,7 @@ The shortcuts can be changed in NVDA's Input Gestures dialog, under the LocalSen
 
 ## Installation
 
-1. Download `LocalSendAccess-0.2.5.nvda-addon` from this repository.
+1. Download `LocalSendAccess-0.2.7.nvda-addon` from this repository.
 2. Open the file and choose Yes to install.
 3. Restart NVDA.
 
@@ -32,7 +32,7 @@ Requires NVDA 2023.1 or later.
 
 ## Building from source
 
-Zip `manifest.ini` and the `appModules` folder into an archive and rename it to `LocalSendAccess-<version>.nvda-addon`.
+Zip `manifest.ini`, the `appModules` folder and the `doc` folder into an archive and rename it to `LocalSendAccess-<version>.nvda-addon`.
 
 ## Author
 
